@@ -9,6 +9,7 @@
 
 
 ## Block 1 Generative Brush
+<img src="images/brush.png" width="400"><br/>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/ExamplesCode" target="_blank">Start: 5 Beispiele von Codes</a>
 * <a href="https://editor.p5js.org/" target="_blank">Online Editor</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/FirstSteps" target="_blank">First Steps</a>
@@ -16,6 +17,7 @@
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/MouseDrawings" target="_blank">Mouse Drawings</a>
 
 ## Block 2 Interactive Mandalas
+<img src="images/mandala.png" width="400"><br/>
 * <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKlp0D-Q2sgPnz1ahIh4yfnrGuZAnA:1696668433511&q=Emma+Kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi-tJ-6xuOBAxUyxAIHHZ_vCyIQ0pQJegQIDRAB&biw=1716&bih=928&dpr=2" target="_blank">Emma Kunz</a>
 * <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKmLFl7sLmFk1KAAsF5nZHJPqgFMHg:1696668976241&q=joy+division+album+cover">Joy Division</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/Transformationen" target="_blank">Transformationen, Rotation</a>
@@ -26,6 +28,7 @@
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/Mandalas" target="_blank">Generative Mandalas</a>
 
 ## Block 3 Fun with Sinus, Cosinus and Noise
+<img src="images/flower.png" width="400"><br/>
 * <a href="https://setosa.io/ev/sine-and-cosine/" target="_blank">Sinus und Cosinus visuell dargestellt</a>
 * <a href="https://en.wikipedia.org/wiki/Perlin_noise" target="_blank">Perlin Noise</a>
 * <a href="https://p5js.org/reference/#/p5/noise" target="_blank">p5 Referenz zu Noise</a>
