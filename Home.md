@@ -8,30 +8,30 @@
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/BeispieleIntros" target="_blank">Creative Coding Intros</a>
 
 
-## Block 1
-* <a href="https://github.com/hzuellig/weltformat2023/wiki/Examples" target="_blank">Start: 5 Beispiele von Codes</a>
+## Block 1 Generative Brush
+* <a href="https://github.com/hzuellig/weltformat2023/wiki/ExamplesCode" target="_blank">Start: 5 Beispiele von Codes</a>
 * <a href="https://editor.p5js.org/" target="_blank">Online Editor</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/FirstSteps" target="_blank">First Steps</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen (Bsp. Editor)</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/MouseDrawings" target="_blank">Mouse Drawings</a>
 
-## Block 2
+## Block 2 Interactive Mandalas
 * <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKlp0D-Q2sgPnz1ahIh4yfnrGuZAnA:1696668433511&q=Emma+Kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi-tJ-6xuOBAxUyxAIHHZ_vCyIQ0pQJegQIDRAB&biw=1716&bih=928&dpr=2" target="_blank">Emma Kunz</a>
 * <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKmLFl7sLmFk1KAAsF5nZHJPqgFMHg:1696668976241&q=joy+division+album+cover">Joy Division</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/Transformationen" target="_blank">Transformationen, Rotation</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/vr0AinkuA" target="_blank">Beispiel Step 1</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/vr0AinkuA" target="_blank">Beispiel Step 1  (Bsp. Editor)</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/Variablen" target="_blank">Das Konzept von Variablen</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/fOboPVVMs" target="_blank">Beispiel Step 2 (Steuerung über Klick)</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/3kj70qvJy" target="_blank">Beispiel Step 3 (automatisches Hochzählen)</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/fOboPVVMs" target="_blank">Beispiel Step 2 (Steuerung über Klick)  (Bsp. Editor)</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/3kj70qvJy" target="_blank">Beispiel Step 3 (automatisches Hochzählen)  (Bsp. Editor)</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/Mandalas" target="_blank">Generative Mandalas</a>
 
 ## Block 3 Fun with Sinus, Cosinus and Noise
 * <a href="https://setosa.io/ev/sine-and-cosine/" target="_blank">Sinus und Cosinus visuell dargestellt</a>
 * <a href="https://en.wikipedia.org/wiki/Perlin_noise" target="_blank">Perlin Noise</a>
 * <a href="https://p5js.org/reference/#/p5/noise" target="_blank">p5 Referenz zu Noise</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/nvBcAd5i2" target="_blank">Spirale Step 1</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/-5r9ybbUQ" target="_blank">Spirale Step 2</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/Rl4aDC_wQ" target="_blank">Flower End</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/nvBcAd5i2" target="_blank">Spirale Step 1  (Bsp. Editor)</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/-5r9ybbUQ" target="_blank">Spirale Step 2  (Bsp. Editor)</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/Rl4aDC_wQ" target="_blank">Flower End  (Bsp. Editor)</a>
 
 # Ressourcen
 ## Referenz

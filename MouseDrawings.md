@@ -103,3 +103,6 @@ Entwickle deine Idee eines digitalen, persönlichen Pinsels auf Basis der obigen
 * https://editor.p5js.org/hzuellig/sketches/SXkNkFktf
 * https://editor.p5js.org/hzuellig/sketches/4mWhNwmal
 * https://editor.p5js.org/hzuellig/sketches/1C4O8BtQp
+
+
+<img src="images/Odin.png" width="400"><br/>

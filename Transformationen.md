@@ -37,8 +37,6 @@ rotate(radians(30));//Rotation Koordinatensystem
 rect(0,0,20,30);//rotes Rechteck Mitte auf Koordinaten 0 des verschobenen und rotierten Systems
 ```
 
-## Fortlaufende Rotation
-* Beispiel: 
 
 ## Daniel Shiffmann erklärt
 https://www.youtube.com/watch?v=o9sgjuh-CBM&t=11s
