@@ -4,13 +4,12 @@
 ## Austausch
 <a href="https://miro.com/app/board/uXjVNdrYgOY=/?share_link_id=903318486541" target="_blank">Unser Miro Board für Austausch</a>
 
+## Rules and Language
+* <a href="https://github.com/hzuellig/weltformat2023/wiki/ExamplesCode" target="_blank">Start: 5 Beispiele von Codes</a>
+
 ## Programm 
-* <a href="https://github.com/hzuellig/weltformat2023/wiki/BeispieleIntros" target="_blank">Creative Coding Intros</a>
-
-
 ## Block 1 Generative Brush
 <img src="images/brush.png" width="400"><br/>
-* <a href="https://github.com/hzuellig/weltformat2023/wiki/ExamplesCode" target="_blank">Start: 5 Beispiele von Codes</a>
 * <a href="https://editor.p5js.org/" target="_blank">Online Editor</a>
 * <a href="https://github.com/hzuellig/weltformat2023/wiki/FirstSteps" target="_blank">First Steps</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen (Bsp. Editor)</a>
@@ -37,6 +36,9 @@
 * <a href="https://editor.p5js.org/hzuellig/sketches/Rl4aDC_wQ" target="_blank">Flower End  (Bsp. Editor)</a>
 
 # Ressourcen
+## Creative Coding im Web
+* <a href="https://github.com/hzuellig/weltformat2023/wiki/BeispieleIntros" target="_blank">Creative Coding Intros</a>
+
 ## Referenz
 * <a href="https://p5js.org/reference/" target="_blank">Online Befehlsreferenz p5.js</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript Referenz</a>
